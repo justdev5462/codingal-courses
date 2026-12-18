@@ -1,0 +1,15 @@
+import keyword
+name = input ("whats your name? : ")
+goal = input ("what is your goal? : ")
+time = input ("by what date do you want to reach this goal? : ")
+daily_minutes = 30
+print ("\n My personal goal plan \n" )
+print ("hi", name)
+print ("goal: ", goal)
+print ("target date: ", time)
+print ("prictice", daily_minutes, "every day")
+print ("status: ", end= "")
+print ("NOT STARTED", end= "         ")
+print ("reminder: ", end= "")
+print ("Practise everyday!")
+print ("in one sentence: Hello",name,"your goal is", goal,"and to reach it by", time, "you must practice", daily_minutes)

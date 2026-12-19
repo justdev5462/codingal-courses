@@ -1,0 +1,8 @@
+name=input("Enter your full name:")
+fav_subject=input("Welcome "+(name)+" enter your favorite subject: ")
+student_number= str("123")
+rating= str("9")
+atendence_count= str("73")
+height= str("201cm")
+status=input ("Status:")
+print ("\n name: "+name+"\n student_number: "+student_number+"\n rating: "+rating+"\n attendence count: "+atendence_count+"\n status: "+status)

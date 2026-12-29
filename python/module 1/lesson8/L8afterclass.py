@@ -24,6 +24,6 @@ elif weekly_average > store_a_average and weekly_average > store_b_average and w
 else:
     verdict = "somewhere in between the three stores"
 print("\n=== SUMMARY ===")
-print("Cost per person this week:", cost_per_person)
-print("Weekly average           :", weekly_average)
-print("Verdict                  :", verdict)
+print("Cost per person this week :", cost_per_person)
+print("Weekly average            :", weekly_average)
+print("Verdict                   :", verdict)
